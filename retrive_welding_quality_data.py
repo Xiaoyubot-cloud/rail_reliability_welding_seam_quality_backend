@@ -8,12 +8,13 @@ Query_Procedures = "/api.json?action=xiaoyu-api.operation.welding.queryWeldingPr
 Query_Robots = "/api.json?action=xiaoyu-api.operation.data.queryRobot"
 Query_Config = "/api.json?action=xiaoyu-api.app.queryConfig"
 Query_Manual = "/api.json?action=xiaoyu-api.operation.manual.queryManual"
+# Query_Manual = "/api.json?action=xiaoyu-api.robot.querySeam"
 Query_ConfigV2 = "/api.json?action=xiaoyu-api.operation.manual.getConfigV2"
 Query_UserPermission = "/api.json?action=xiaoyu-api.operation.user.queryUserPermission"
 Query_Company = "/api.json?action=xiaoyu-api.operation.company.query"
 headers = {
     "source": "internal-script",
-    "Authorization": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ7XCJjb21wYW55SWRcIjoxLFwiYXBwVHlwZVwiOlwiSU5URVJOQUxfQVBQXCIsXCJ1c2VyVHlwZVwiOlwiZmVpc2h1XCIsXCJ1c2VyUm9sZVwiOlwidXNlclwiLFwidXNlcklkXCI6MjAsXCJ1c2VybmFtZVwiOlwi5ZGo6ZO25bedXCJ9IiwiaWF0IjoxNzY4ODc1NTA5LCJleHAiOjE3Njk0ODAzMDl9.mskE7LaA5GZ-7DQKoLx-rtcQJG4q6-DL-WUhPwHKCh9Zpn3q58JYNnUa7Qm1CBTNPXH8g_3vx32w6Nfh06nQqA"
+    "Authorization": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJzdWIiOiJ7XCJjb21wYW55SWRcIjoxLFwiYXBwVHlwZVwiOlwiSU5URVJOQUxfQVBQXCIsXCJ1c2VyVHlwZVwiOlwiZmVpc2h1XCIsXCJ1c2VyUm9sZVwiOlwidXNlclwiLFwidXNlcklkXCI6MjAsXCJ1c2VybmFtZVwiOlwi5ZGo6ZO25bedXCJ9IiwiaWF0IjoxNzY5NDgzMzUxLCJleHAiOjE3NzAwODgxNTF9.cxARBVq7C40hKoGnBeLrsQ144Ry70Nim7iG2JUW1YruOoWA2PZ3uBVwzq6SBxCt2YKSxtwUG6zAwUTpWS8ZThQ"
 }
 
 class ProcedureAPIService:

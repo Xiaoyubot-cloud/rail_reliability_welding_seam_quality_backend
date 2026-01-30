@@ -43,11 +43,11 @@ def get_seam_distance_stats():
         end_date = datetime.strptime(end_date_str, '%Y-%m-%d')
         end_date = end_date.replace(hour=23, minute=59, second=59)
 
-        # Parse company IDs
+        # Parse company IDs (default to all companies 0-20 if not specified)
         if company_ids_str:
             company_ids = [int(c.strip()) for c in company_ids_str.split(',') if c.strip()]
         else:
-            company_ids = [2]
+            company_ids = list(range(21))  # 0-20 inclusive
 
         # Parse device IDs
         device_ids = [d.strip() for d in device_ids_str.split(',') if d.strip()]
@@ -77,14 +77,8 @@ def get_seam_distance_stats():
 
         welding_records = query.all()
 
-        # Initialize data structures
-        charts_data = {
-            'UR7e_横焊': [],
-            'UR7e_立焊': [],
-            'UR12e_横焊': [],
-            'UR12e_立焊': []
-        }
-
+        # Initialize data structures - we'll populate charts_data dynamically
+        charts_data = {}
         missing_in_tasks = []
         missing_distance = []
         distance_bins = defaultdict(lambda: defaultdict(lambda: {
@@ -92,14 +86,10 @@ def get_seam_distance_stats():
             'total': 0,
             'welding_ids': []
         }))
-
-        logger.info(f"Processing {len(welding_records)} welding records")
-        processed_count = 0
-        missing_tasks_count = 0
-
-        # Build qualification lookup map
         qualification_lookup = {}
-        missing_dist_count = 0
+        processed_count = 0
+
+        logger.info(f"Found {len(welding_records)} welding records for distance analysis")
 
         # Process each welding record
         for record in welding_records:
@@ -127,7 +117,7 @@ def get_seam_distance_stats():
                         'welding_id': record.task_id,
                         'device': record.device_id,
                         'date': record.record_time.isoformat(),
-                        'position': record.welding_position,
+                        'position': normalized_position,
                         'start_distance_m': start_dist,
                         'end_distance_m': end_dist
                     })
@@ -141,9 +131,14 @@ def get_seam_distance_stats():
                 bin_size = 50  # mm
                 distance_bin = (int(max_distance_mm / bin_size) * bin_size)
 
-                # Determine key for charts
+                # Determine key for charts using actual position from database (with corruption)
                 chart_key = f"{record.device_type}_{record.welding_position}"
-                if chart_key in charts_data and task_record:
+
+                # Ensure the chart key exists in charts_data
+                if chart_key not in charts_data:
+                    charts_data[chart_key] = []
+
+                if task_record:
                     distance_bins[chart_key][distance_bin]['total'] += 1
                     distance_bins[chart_key][distance_bin]['welding_ids'].append(record.task_id)
 
@@ -168,6 +163,8 @@ def get_seam_distance_stats():
                     # Count as qualified if eval_result=1
                     if record.eval_result == 1:
                         distance_bins[chart_key][distance_bin]['qualified'] += 1
+
+                    processed_count += 1  # Increment counter for successful processing
 
             except Exception as e:
                 logging.error(f"Error processing task {record.task_id}: {str(e)}")

@@ -1,0 +1,1937 @@
+2026-01-10T02:01:01Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T02:01:01Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T02:01:01Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T02:01:01Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T02:01:01Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T02:01:01Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T02:01:02Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T02:01:02Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T02:01:02Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@215a856
+2026-01-10T02:09:48Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T02:09:48Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T02:09:48Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T02:09:48Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T02:09:48Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T02:09:48Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T02:09:48Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T02:09:48Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T02:09:48Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@569342e
+2026-01-10T02:11:25Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T02:11:25Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T02:11:25Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T03:00:45Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T03:00:45Z DEBUG c.x.g.GuideMateApplication Initializing storage clean manager
+2026-01-10T03:00:45Z INFO  c.x.g.u.StorageCleanHelper Initializing StorageCleanHelper with:
+2026-01-10T02:11:25Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T03:00:45Z INFO  c.x.g.u.StorageCleanHelper   Target directory: /storage/emulated/0/Android/data/com.xiaoyu.guidemate/files/results
+2026-01-10T02:11:25Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T02:11:25Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T02:11:25Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T03:00:45Z INFO  c.x.g.u.StorageCleanHelper   Max total size: 15.00 GB
+2026-01-10T03:00:45Z INFO  c.x.g.u.StorageCleanHelper   Max directories: 15
+2026-01-10T02:11:25Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T02:11:25Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@fe2557
+2026-01-10T02:12:13Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T02:12:13Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T02:12:13Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T02:12:13Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T02:12:13Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T03:00:45Z INFO  c.x.g.u.StorageCleanHelper   Ignore directory: /storage/emulated/0/Android/data/com.xiaoyu.guidemate/files/results/current-session
+2026-01-10T03:00:45Z INFO  c.x.g.u.StorageCleanHelper   Periodic check: true (every 30 minutes)
+2026-01-10T03:00:45Z INFO  c.x.g.u.StorageCleanHelper   Min free space: 3.00 GB
+2026-01-10T03:00:45Z INFO  c.x.g.u.StorageCleanHelper Lifecycle observer registered
+2026-01-10T03:00:45Z INFO  c.x.g.u.StorageCleanHelper Periodic storage check stopped
+2026-01-10T03:00:45Z INFO  c.x.g.u.StorageCleanHelper StorageCleanHelper initialized successfully
+2026-01-10T03:00:45Z INFO  c.x.g.GuideMateApplication Storage clean manager initialized successfully
+2026-01-10T03:00:45Z INFO  c.x.g.u.StorageCleanHelper Periodic storage check started (interval: 30 minutes)
+2026-01-10T02:12:13Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T02:12:13Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T02:12:13Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T02:12:13Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@1d05f3b
+2026-01-10T03:00:45Z INFO  c.x.g.u.StorageCleanManager Starting storage cleanup
+2026-01-10T03:00:45Z INFO  c.x.g.u.StorageCleanManager Available space: 45.35 GB, Max total size: 15.00 GB
+2026-01-10T02:12:35Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T02:12:36Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T02:12:36Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T02:12:36Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T02:12:36Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T02:12:36Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T02:12:36Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T03:00:45Z INFO  c.x.g.u.StorageCleanManager No valid subdirectories to clean
+2026-01-10T03:00:46Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T03:00:46Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T03:00:46Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T03:00:46Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T03:00:46Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T03:00:46Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T03:00:46Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T03:00:46Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@3e2aa2f
+2026-01-10T03:01:22Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T03:01:23Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T03:01:23Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T03:01:23Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T03:01:23Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T02:12:36Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T02:12:36Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@215a856
+2026-01-10T02:18:38Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T02:18:38Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T02:18:38Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T02:18:38Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T02:18:38Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T02:18:38Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T02:18:40Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T02:18:40Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T02:18:40Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@569342e
+2026-01-10T02:19:17Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T02:19:17Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T02:19:17Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T02:19:17Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T02:19:17Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T02:19:17Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T02:19:18Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T02:19:18Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T02:19:18Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@8837b4b
+2026-01-10T02:21:07Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T02:21:08Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T02:21:08Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T02:21:08Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T02:21:08Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T02:21:08Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T02:21:08Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T02:21:08Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T02:21:08Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@75f6fe3
+2026-01-10T02:22:58Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T02:22:58Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T02:22:58Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T02:22:58Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T02:22:58Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T02:22:58Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T02:22:58Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T02:22:58Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T02:22:58Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@fe2557
+2026-01-10T02:26:26Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T02:26:26Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T02:26:26Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T02:26:26Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T02:26:26Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T02:26:26Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T02:26:27Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T02:26:27Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T02:26:27Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@ef14e40
+2026-01-10T02:28:46Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T02:28:46Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T02:28:46Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T02:28:46Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T02:28:46Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T02:28:46Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T02:28:47Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T03:01:23Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T03:01:23Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T03:01:23Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T03:01:23Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@75f6fe3
+2026-01-10T03:03:46Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T03:03:46Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T03:03:46Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T03:03:46Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T03:03:47Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T03:03:47Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T03:03:48Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T03:03:48Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T03:03:48Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T03:12:50Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T03:12:50Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T03:12:50Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T03:12:50Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T03:12:50Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T02:28:47Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T02:28:47Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@8837b4b
+2026-01-10T02:29:48Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T02:29:49Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T03:12:50Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T03:12:50Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T03:12:50Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T02:29:49Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T02:29:49Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T02:29:49Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T02:29:49Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T02:29:49Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T02:29:49Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@1d05f3b
+2026-01-10T02:29:49Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T02:30:03Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T02:30:03Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T02:30:03Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T02:30:03Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:00:17Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:00:17Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:00:17Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:00:17Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:00:17Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:00:17Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T02:30:03Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T02:30:03Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:00:17Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:00:17Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:00:17Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@415f704
+2026-01-10T01:01:13Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T03:12:50Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@ef14e40
+2026-01-10T03:16:52Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T03:16:52Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T03:16:52Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T03:16:52Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T03:16:52Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T03:16:52Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T03:16:52Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T03:16:52Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T03:16:52Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@75f6fe3
+2026-01-10T01:01:13Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:01:13Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:01:13Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:01:13Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:01:13Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:01:13Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:01:13Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:01:13Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@a83c9f9
+2026-01-10T01:02:15Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:02:16Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:02:16Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:02:16Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:02:16Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T03:19:04Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T03:19:05Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T03:19:05Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T02:30:03Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T02:30:03Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T02:30:03Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T02:30:03Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@215a856
+2026-01-10T02:30:03Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T02:30:03Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T02:30:03Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T02:30:03Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:02:16Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:02:16Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:02:16Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T02:30:03Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:02:16Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@dcd42d8
+2026-01-10T01:02:28Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T03:19:05Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T03:19:05Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T03:19:05Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:02:28Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:02:28Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:02:28Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:02:28Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:02:28Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:02:28Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T02:30:03Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T02:30:03Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T02:30:03Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@75f6fe3
+2026-01-10T01:02:28Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:02:28Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@3f0d83b
+2026-01-10T01:03:23Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T02:32:00Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T02:32:01Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T02:32:01Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T02:32:01Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T02:32:01Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T02:32:01Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T02:32:01Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T02:32:01Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T02:32:01Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@7aea1ec
+2026-01-10T02:33:19Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T02:33:19Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:03:23Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:03:23Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T02:33:19Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T02:33:19Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T02:33:19Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T02:33:19Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T02:33:19Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T02:33:19Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@cdd2070
+2026-01-10T02:33:19Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T03:19:06Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T03:19:06Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T03:19:06Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T03:27:41Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T03:27:41Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T03:27:41Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T03:27:41Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T03:27:41Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T03:27:41Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T03:27:42Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T03:27:42Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@75f6fe3
+2026-01-10T03:27:42Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T03:33:44Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T03:33:45Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T03:33:45Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T03:33:45Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T03:33:45Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T02:41:53Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T02:41:53Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T03:33:45Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T02:41:53Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T02:41:53Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:03:23Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:03:23Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:03:23Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:03:24Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:03:24Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:03:24Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@8837b4b
+2026-01-10T01:03:24Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:03:24Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:03:24Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:03:24Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T03:33:45Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:03:24Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:03:24Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:03:24Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:03:24Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:03:24Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@ef14e40
+2026-01-10T03:33:45Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T03:33:45Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@1d05f3b
+2026-01-10T03:34:07Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:04:05Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T03:34:08Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T03:34:08Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T03:34:08Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T03:34:08Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T03:34:08Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T03:34:09Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T03:34:09Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T03:34:09Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T01:04:05Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:04:05Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T03:42:52Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T03:42:52Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T03:42:52Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:04:05Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:04:05Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:04:05Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T02:41:53Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T02:41:53Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T02:41:53Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T02:41:53Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T02:41:53Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T02:44:11Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T02:44:11Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T03:42:52Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T03:42:52Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T03:42:52Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T03:42:53Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T03:42:53Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T03:42:53Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@cdd2070
+2026-01-10T03:49:20Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T03:49:20Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T03:49:20Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T02:44:11Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T02:44:11Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T02:44:11Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T03:49:20Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T03:49:20Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T03:49:20Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T02:44:11Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T02:44:11Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T02:44:11Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T02:44:11Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@fe2557
+2026-01-10T02:45:00Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:04:06Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:04:06Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:04:06Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@75f6fe3
+2026-01-10T03:49:20Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T03:49:20Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:09:14Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T03:49:20Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T03:55:58Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:09:15Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:09:15Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:09:15Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:09:15Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:09:15Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:09:18Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T03:55:58Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T03:55:58Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T03:55:58Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T03:55:58Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T03:55:58Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T03:55:58Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-3-thread-1,5,main]
+2026-01-10T03:55:58Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@8c06c23
+2026-01-10T03:55:58Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T03:56:12Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T03:56:12Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T03:56:12Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T02:45:01Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T02:45:01Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T03:56:12Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T03:56:12Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T03:56:12Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T03:56:12Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T03:56:12Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T03:56:12Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@cdd2070
+2026-01-10T02:45:01Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T02:45:01Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:09:18Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:09:18Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@3f0d83b
+2026-01-10T01:09:28Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T02:45:01Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T02:45:01Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:09:28Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:09:28Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:09:28Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T02:45:01Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T02:45:01Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@75f6fe3
+2026-01-10T02:47:27Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T02:47:27Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T02:47:27Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T02:47:27Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T02:47:27Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T02:47:27Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T02:47:27Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:09:28Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:09:28Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:09:28Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T02:47:27Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T02:47:27Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@ef14e40
+2026-01-10T02:48:55Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T02:48:55Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T02:48:55Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T02:48:55Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T02:48:55Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T02:48:55Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T02:48:57Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T02:48:57Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T02:48:57Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T02:52:03Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T02:52:03Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T02:52:03Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T02:52:03Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T02:52:03Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T02:52:03Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T02:52:03Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T02:52:03Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T02:52:03Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@fe2557
+2026-01-10T02:56:01Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T02:56:02Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T02:56:02Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T02:56:02Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T02:56:02Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T02:56:02Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T02:56:02Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:09:28Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:09:28Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@fe2557
+2026-01-10T01:11:37Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:11:38Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:11:38Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:11:38Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:11:38Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:11:38Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:11:38Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:11:38Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@cdd2070
+2026-01-10T01:11:38Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:12:02Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:12:02Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:12:02Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:12:02Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:12:02Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:12:02Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:12:02Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:12:02Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:12:02Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@569342e
+2026-01-10T01:12:42Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:12:42Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:12:42Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:12:42Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:12:42Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:12:42Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:12:43Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:12:43Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:12:43Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@ef14e40
+2026-01-10T01:13:19Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:13:19Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:13:19Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:13:19Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:13:19Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:13:19Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:13:19Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:13:19Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:13:19Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@215a856
+2026-01-10T01:14:10Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:14:10Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:14:10Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:14:10Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:14:10Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:14:10Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:14:11Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:14:11Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:14:11Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@75f6fe3
+2026-01-10T01:15:56Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:15:56Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:15:56Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:15:56Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:15:56Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:15:56Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:15:56Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:15:56Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@255dc86
+2026-01-10T01:15:56Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:16:10Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:16:10Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:16:10Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:16:10Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:16:10Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:16:10Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:16:10Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:16:11Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:16:11Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@a83c9f9
+2026-01-10T02:56:02Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T02:56:02Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@ef14e40
+2026-01-10T02:58:37Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T02:58:37Z DEBUG c.x.g.GuideMateApplication Initializing storage clean manager
+2026-01-10T01:16:50Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:16:50Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:16:50Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:16:50Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:16:50Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T02:58:37Z INFO  c.x.g.u.StorageCleanHelper   Max directories: 15
+2026-01-10T02:58:37Z INFO  c.x.g.u.StorageCleanHelper Initializing StorageCleanHelper with:
+2026-01-10T02:58:37Z INFO  c.x.g.u.StorageCleanHelper   Target directory: /storage/emulated/0/Android/data/com.xiaoyu.guidemate/files/results
+2026-01-10T02:58:37Z INFO  c.x.g.u.StorageCleanHelper   Ignore directory: /storage/emulated/0/Android/data/com.xiaoyu.guidemate/files/results/current-session
+2026-01-10T02:58:37Z INFO  c.x.g.u.StorageCleanHelper   Periodic check: true (every 30 minutes)
+2026-01-10T02:58:37Z INFO  c.x.g.u.StorageCleanHelper   Max total size: 15.00 GB
+2026-01-10T01:16:50Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:16:50Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T02:58:37Z INFO  c.x.g.u.StorageCleanHelper   Min free space: 3.00 GB
+2026-01-10T02:58:37Z INFO  c.x.g.u.StorageCleanHelper Lifecycle observer registered
+2026-01-10T02:58:37Z INFO  c.x.g.u.StorageCleanHelper Periodic storage check started (interval: 30 minutes)
+2026-01-10T02:58:37Z INFO  c.x.g.u.StorageCleanHelper StorageCleanHelper initialized successfully
+2026-01-10T02:58:37Z INFO  c.x.g.u.StorageCleanHelper Periodic storage check stopped
+2026-01-10T02:58:37Z INFO  c.x.g.u.StorageCleanManager Starting storage cleanup
+2026-01-10T02:58:37Z INFO  c.x.g.u.StorageCleanManager Available space: 32.53 GB, Max total size: 15.00 GB
+2026-01-10T02:58:37Z INFO  c.x.g.GuideMateApplication Storage clean manager initialized successfully
+2026-01-10T02:58:37Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T02:58:37Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T02:58:37Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T02:58:37Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T02:58:37Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T02:58:37Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T02:58:37Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T02:58:37Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@dea1827
+2026-01-10T01:16:50Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:16:50Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@8837b4b
+2026-01-10T01:18:07Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:18:07Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:18:07Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:18:07Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:18:07Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:18:07Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:18:07Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:18:07Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:18:07Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@35ed287
+2026-01-10T01:19:06Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:19:07Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:19:07Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:19:07Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:19:07Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:19:07Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:19:07Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:19:07Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:19:07Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@dcd42d8
+2026-01-10T01:20:07Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:20:07Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:20:07Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:20:07Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:20:07Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:20:07Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:20:07Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:20:07Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:20:07Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@23ac71f
+2026-01-10T01:21:55Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:21:55Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:21:55Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:21:55Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:21:55Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:21:55Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:21:55Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:21:55Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:21:55Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@fe2557
+2026-01-10T01:26:18Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:26:18Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:26:18Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:26:18Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:26:18Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:26:18Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:26:18Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:26:18Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@cdd2070
+2026-01-10T01:26:18Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:27:00Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:27:00Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:27:00Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:27:00Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:27:00Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:27:00Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:27:00Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:27:00Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:27:00Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@569342e
+2026-01-10T01:27:20Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:27:20Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:27:20Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:27:20Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:27:20Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:27:20Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:27:21Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:27:21Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:27:21Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@3f0d83b
+2026-01-10T01:27:21Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:27:22Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:27:22Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:27:22Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:27:22Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:27:22Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:27:22Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:27:22Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:27:22Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@215a856
+2026-01-10T01:28:15Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:28:15Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:28:15Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:28:15Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:28:15Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:28:15Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:28:15Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:28:15Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:28:15Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@35ed287
+2026-01-10T01:30:39Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:30:39Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:30:39Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:30:39Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:30:39Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:30:39Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:30:39Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:30:39Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:30:39Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@c890d1e
+2026-01-10T01:33:04Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:33:04Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:33:04Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:33:04Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:33:04Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:33:04Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:33:05Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:33:05Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:33:05Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@255dc86
+2026-01-10T01:34:27Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:34:28Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:34:28Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:34:28Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:34:28Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:34:28Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:34:28Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:34:28Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:34:28Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@dcd42d8
+2026-01-10T01:35:18Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:35:19Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:35:19Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:35:19Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:35:19Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:35:19Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:35:19Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:35:19Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:35:19Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@a83c9f9
+2026-01-10T01:35:33Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:35:33Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:35:33Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:35:33Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:35:33Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:35:33Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:35:34Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:35:34Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:35:34Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@23ac71f
+2026-01-10T01:40:35Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:40:35Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:40:35Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:40:35Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:40:35Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:40:35Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:40:36Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:40:36Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:40:36Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@fe2557
+2026-01-10T01:42:14Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:42:14Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:42:14Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:42:14Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:42:14Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:42:14Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:42:14Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:42:14Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:42:14Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@569342e
+2026-01-10T01:43:40Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:43:40Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:43:40Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:43:40Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:43:40Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:43:40Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:43:41Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:43:41Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:43:41Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@215a856
+2026-01-10T01:43:46Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:43:47Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:43:47Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:43:47Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:43:47Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:43:47Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:43:47Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:43:47Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:43:47Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@dcd42d8
+2026-01-10T01:46:30Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:46:30Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:46:30Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:46:30Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:46:30Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:46:30Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:46:30Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:46:30Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:46:30Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@35ed287
+2026-01-10T01:48:18Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:48:18Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:48:18Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:48:18Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:48:18Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:48:18Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:48:18Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:48:18Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:48:18Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@66f4d7b
+2026-01-10T01:53:13Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:53:13Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:53:13Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:53:13Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:53:13Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:53:13Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:53:13Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:53:13Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:53:13Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@569342e
+2026-01-10T01:55:41Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:55:42Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:55:42Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:55:42Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:55:42Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:55:42Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:55:42Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:55:42Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:55:42Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@325d49c
+2026-01-10T01:57:20Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T01:57:20Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T01:57:20Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T01:57:20Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T01:57:20Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T01:57:20Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T01:57:20Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T01:57:20Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T01:57:20Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@fe2557
+2026-01-10T00:11:47Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:11:47Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:11:47Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:11:47Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:11:47Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:11:47Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:11:48Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:11:48Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@66f4d7b
+2026-01-10T00:11:48Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:12:16Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:12:16Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:12:16Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:12:16Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:12:16Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:12:16Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:12:16Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-3-thread-1,5,main]
+2026-01-10T00:12:16Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:12:16Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@682295c
+2026-01-10T00:13:26Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:13:26Z DEBUG c.x.g.GuideMateApplication Initializing storage clean manager
+2026-01-10T00:13:27Z INFO  c.x.g.u.StorageCleanHelper   Periodic check: true (every 30 minutes)
+2026-01-10T00:13:27Z INFO  c.x.g.u.StorageCleanHelper   Min free space: 3.00 GB
+2026-01-10T00:13:27Z INFO  c.x.g.u.StorageCleanHelper   Max total size: 15.00 GB
+2026-01-10T00:13:27Z INFO  c.x.g.u.StorageCleanHelper   Max directories: 15
+2026-01-10T00:13:27Z INFO  c.x.g.u.StorageCleanHelper   Ignore directory: /storage/emulated/0/Android/data/com.xiaoyu.guidemate/files/results/current-session
+2026-01-10T00:13:27Z INFO  c.x.g.u.StorageCleanHelper   Target directory: /storage/emulated/0/Android/data/com.xiaoyu.guidemate/files/results
+2026-01-10T00:13:27Z INFO  c.x.g.u.StorageCleanHelper Initializing StorageCleanHelper with:
+2026-01-10T00:13:27Z INFO  c.x.g.u.StorageCleanHelper Lifecycle observer registered
+2026-01-10T00:13:27Z INFO  c.x.g.u.StorageCleanHelper Periodic storage check stopped
+2026-01-10T00:13:27Z INFO  c.x.g.u.StorageCleanHelper Periodic storage check started (interval: 30 minutes)
+2026-01-10T00:13:27Z INFO  c.x.g.u.StorageCleanManager Starting storage cleanup
+2026-01-10T00:13:27Z INFO  c.x.g.u.StorageCleanHelper StorageCleanHelper initialized successfully
+2026-01-10T00:13:27Z INFO  c.x.g.GuideMateApplication Storage clean manager initialized successfully
+2026-01-10T00:13:27Z INFO  c.x.g.u.StorageCleanManager Available space: 35.70 GB, Max total size: 15.00 GB
+2026-01-10T00:13:27Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:13:27Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:13:27Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:13:27Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:13:27Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:13:27Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-3-thread-1,5,main]
+2026-01-10T00:13:27Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@6f03b41
+2026-01-10T00:13:27Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:14:25Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:14:26Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:14:26Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:14:26Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:14:26Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:14:26Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:14:26Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-3-thread-1,5,main]
+2026-01-10T00:14:26Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:14:26Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@831c60e
+2026-01-10T00:14:47Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:14:47Z DEBUG c.x.g.GuideMateApplication Initializing storage clean manager
+2026-01-10T00:14:48Z INFO  c.x.g.u.StorageCleanHelper   Ignore directory: /storage/emulated/0/Android/data/com.xiaoyu.guidemate/files/results/current-session
+2026-01-10T00:14:48Z INFO  c.x.g.u.StorageCleanHelper   Max directories: 15
+2026-01-10T00:14:48Z INFO  c.x.g.u.StorageCleanHelper Initializing StorageCleanHelper with:
+2026-01-10T00:14:48Z INFO  c.x.g.u.StorageCleanHelper   Target directory: /storage/emulated/0/Android/data/com.xiaoyu.guidemate/files/results
+2026-01-10T00:14:48Z INFO  c.x.g.u.StorageCleanHelper   Periodic check: true (every 30 minutes)
+2026-01-10T00:14:48Z INFO  c.x.g.u.StorageCleanHelper   Min free space: 3.00 GB
+2026-01-10T00:14:48Z INFO  c.x.g.u.StorageCleanHelper   Max total size: 15.00 GB
+2026-01-10T00:14:48Z INFO  c.x.g.u.StorageCleanManager Starting storage cleanup
+2026-01-10T00:14:48Z INFO  c.x.g.u.StorageCleanHelper Periodic storage check started (interval: 30 minutes)
+2026-01-10T00:14:48Z INFO  c.x.g.u.StorageCleanManager Available space: 40.65 GB, Max total size: 15.00 GB
+2026-01-10T00:14:48Z INFO  c.x.g.u.StorageCleanHelper Lifecycle observer registered
+2026-01-10T00:14:48Z INFO  c.x.g.u.StorageCleanHelper Periodic storage check stopped
+2026-01-10T00:14:48Z INFO  c.x.g.u.StorageCleanHelper StorageCleanHelper initialized successfully
+2026-01-10T00:14:48Z INFO  c.x.g.GuideMateApplication Storage clean manager initialized successfully
+2026-01-10T00:14:48Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:14:48Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:14:48Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:14:48Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:14:48Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:14:48Z DEBUG c.x.g.u.StorageCleanManager Cached size for 2026-01-09-16-17-24: 2.43 GB
+2026-01-10T00:14:48Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:14:48Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@ee92bd2
+2026-01-10T00:14:48Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-3-thread-1,5,main]
+2026-01-10T00:17:31Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:17:31Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:17:31Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:17:31Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:17:31Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:17:31Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:17:31Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:17:31Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:17:31Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@cdd2070
+2026-01-10T00:21:00Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:21:00Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:21:00Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:21:00Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:21:00Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:21:00Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:21:01Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:21:01Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:21:01Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@701532f
+2026-01-10T00:24:25Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:24:26Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:24:26Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:24:26Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:24:26Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:24:26Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:24:26Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:24:26Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:24:26Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@569342e
+2026-01-10T00:24:48Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:24:48Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:24:48Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:24:48Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:24:48Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:24:48Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:24:48Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:24:48Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:24:48Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@fe2557
+2026-01-10T00:27:58Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:27:58Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:27:58Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:27:58Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:27:58Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:27:58Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:27:58Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:27:58Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:27:58Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@c90a110
+2026-01-10T00:31:57Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:31:57Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:31:57Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:31:57Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:31:57Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:31:57Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:31:57Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-3-thread-1,5,main]
+2026-01-10T00:31:57Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:31:57Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@f0e44b1
+2026-01-10T00:32:08Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:32:08Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:32:08Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:32:08Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:32:08Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:32:08Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:32:08Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-3-thread-1,5,main]
+2026-01-10T00:32:08Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:32:08Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@86dddc4
+2026-01-10T00:32:08Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:32:08Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:32:08Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:32:08Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:32:08Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:32:08Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:32:09Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-3-thread-1,5,main]
+2026-01-10T00:32:09Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@7d3a5dd
+2026-01-10T00:32:09Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:32:13Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:32:13Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:32:13Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:32:13Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:32:13Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:32:13Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:32:13Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-3-thread-1,5,main]
+2026-01-10T00:32:13Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:32:13Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@56ac641
+2026-01-10T00:32:15Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:32:15Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:32:15Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:32:15Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:32:15Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:32:15Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:32:15Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:32:15Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:32:15Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@cdd2070
+2026-01-10T00:32:18Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:32:18Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:32:18Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:32:18Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:32:18Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:32:18Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:32:18Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-3-thread-1,5,main]
+2026-01-10T00:32:18Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@267aebe
+2026-01-10T00:32:18Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:32:22Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:32:22Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:32:22Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:32:22Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:32:22Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:32:22Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:32:22Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-3-thread-1,5,main]
+2026-01-10T00:32:22Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:32:22Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@ffecf22
+2026-01-10T00:32:23Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:32:23Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:32:23Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:32:23Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:32:23Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:32:23Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:32:23Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:32:23Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:32:23Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@66f4d7b
+2026-01-10T00:32:27Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:32:27Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:32:27Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:32:27Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:32:27Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:32:27Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:32:27Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-3-thread-1,5,main]
+2026-01-10T00:32:27Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:32:27Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@cfbb79f
+2026-01-10T00:32:33Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:32:33Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:32:33Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:32:33Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:32:33Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:32:33Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:32:33Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-3-thread-1,5,main]
+2026-01-10T00:32:33Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:32:33Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@95e6835
+2026-01-10T00:32:37Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:32:37Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:32:37Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:32:37Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:32:37Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:32:37Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:32:37Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:32:37Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-3-thread-1,5,main]
+2026-01-10T00:32:37Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@6f58899
+2026-01-10T00:32:42Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:32:42Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:32:42Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:32:42Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:32:42Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:32:42Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:32:42Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-3-thread-1,5,main]
+2026-01-10T00:32:42Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@3f27116
+2026-01-10T00:32:42Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:37:08Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:37:08Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:37:08Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:37:08Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:37:08Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:37:08Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:37:09Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:37:09Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:37:09Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@fe2557
+2026-01-10T00:39:21Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:39:21Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:39:21Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:39:21Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:39:21Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:39:21Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:39:21Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:39:21Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:39:21Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@569342e
+2026-01-10T00:42:04Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:42:04Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:42:04Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:42:04Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:42:04Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:42:04Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:42:04Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:42:04Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:42:04Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@c90a110
+2026-01-10T00:45:14Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:45:15Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:45:15Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:45:15Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:45:15Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:45:15Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:45:15Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:45:15Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@cdd2070
+2026-01-10T00:45:15Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:46:10Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:46:10Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:46:10Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:46:10Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:46:10Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:46:10Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:46:10Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:46:10Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:46:10Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@35ed287
+2026-01-10T00:46:44Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:46:44Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:46:44Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:46:44Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:46:44Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:46:44Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:46:44Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:46:44Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:46:44Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@8837b4b
+2026-01-10T00:47:05Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:47:05Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:47:05Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:47:05Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:47:05Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:47:05Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:47:05Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:47:05Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:47:05Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@dcd42d8
+2026-01-10T00:47:44Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:47:44Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:47:44Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:47:44Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:47:44Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:47:44Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:47:44Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:47:44Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:47:44Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@66f4d7b
+2026-01-10T00:47:53Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:47:53Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:47:53Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:47:53Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:47:53Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:47:53Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:47:53Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:47:53Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:47:53Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@3f0d83b
+2026-01-10T00:48:17Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:48:17Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:48:17Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:48:17Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:48:17Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:48:17Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:48:18Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:48:18Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:48:18Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@215a856
+2026-01-10T00:48:50Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:48:50Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:48:50Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:48:50Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:48:50Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:48:50Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:48:50Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:48:50Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@ef14e40
+2026-01-10T00:48:50Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:49:05Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:49:05Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:49:05Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:49:05Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:49:05Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:49:05Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:49:06Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:49:06Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:49:06Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@75f6fe3
+2026-01-10T00:49:52Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:49:52Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:49:52Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:49:52Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:49:52Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:49:52Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:49:52Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:49:52Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:49:52Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@255dc86
+2026-01-10T00:50:05Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:50:05Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:50:05Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:50:05Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:50:05Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:50:05Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:50:05Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:50:05Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:50:05Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@23ac71f
+2026-01-10T00:50:08Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:50:08Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:50:08Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:50:08Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:50:08Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:50:08Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:50:08Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:50:08Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:50:08Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@fe2557
+2026-01-10T00:50:32Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:50:33Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:50:33Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:50:33Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:50:33Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:50:33Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:50:33Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:50:33Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:50:33Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@a83c9f9
+2026-01-10T00:50:42Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:50:42Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:50:42Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:50:42Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:50:42Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:50:42Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:50:43Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:50:43Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:50:43Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@415f704
+2026-01-10T00:54:33Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:54:33Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:54:33Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:54:33Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:54:33Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:54:33Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:54:33Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:54:33Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:54:33Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@569342e
+2026-01-10T00:57:34Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:57:34Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:57:34Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:57:34Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:57:34Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:57:34Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:57:34Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:57:34Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:57:34Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@215a856
+2026-01-10T00:57:41Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:57:41Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:57:41Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:57:41Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:57:41Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:57:41Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:57:41Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:57:41Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:57:41Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@35ed287
+2026-01-10T00:59:15Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:59:16Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:59:16Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:59:16Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:59:16Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:59:16Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:59:16Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:59:16Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:59:16Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@255dc86
+2026-01-10T00:59:23Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:59:23Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:59:23Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:59:23Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:59:23Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:59:23Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:59:23Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:59:23Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:59:23Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@23ac71f
+2026-01-10T00:59:33Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T00:59:33Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T00:59:33Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T00:59:33Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T00:59:33Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T00:59:33Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T00:59:33Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T00:59:33Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T00:59:33Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@cdd2070
+2026-01-10T04:01:43Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T04:01:43Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T04:01:43Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T04:01:43Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T04:01:43Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T04:01:43Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T04:01:43Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T04:01:43Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@9bd7401
+2026-01-10T04:01:43Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T04:02:40Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T04:02:40Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T04:02:40Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T04:02:40Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T04:02:40Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T04:02:40Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T04:02:40Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T04:02:40Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T04:02:40Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@973eeac
+2026-01-10T04:04:15Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T04:04:15Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T04:04:15Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T04:04:15Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T04:04:15Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T04:04:15Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T04:04:17Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T04:04:17Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T04:04:17Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T04:09:31Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T04:09:31Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T04:09:31Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T04:09:31Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T04:09:31Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T04:09:31Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T04:09:31Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T04:09:31Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T04:09:31Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@973eeac
+2026-01-10T04:19:26Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T04:19:27Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T04:19:27Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T04:19:27Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T04:19:27Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T04:19:27Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T04:19:28Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T04:19:29Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T04:19:29Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T04:34:32Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T04:34:32Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T04:34:32Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T04:34:32Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T04:34:32Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T04:34:32Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T04:34:33Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T04:34:33Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T04:34:33Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T04:34:54Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T04:34:54Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T04:34:54Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T04:34:54Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T04:34:54Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T04:34:54Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T04:34:54Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T04:34:54Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T04:34:54Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@1d05f3b
+2026-01-10T04:38:16Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T04:38:16Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T04:38:16Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T04:38:16Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T04:38:16Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T04:38:16Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T04:38:17Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T04:38:17Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T04:38:17Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@701532f
+2026-01-10T04:44:04Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T04:44:05Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T04:44:05Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T04:44:05Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T04:44:05Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T04:44:05Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T04:44:05Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T04:44:05Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T04:44:05Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@1d05f3b
+2026-01-10T04:49:35Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T04:49:35Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T04:49:35Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T04:49:35Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T04:49:35Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T04:49:35Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T04:49:37Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T04:49:37Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T04:49:37Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T04:51:53Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T04:51:53Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T04:51:53Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T04:51:54Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T04:51:54Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T04:51:54Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T04:51:54Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T04:51:54Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T04:51:54Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@c90a110
+2026-01-10T04:52:06Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T04:52:06Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T04:52:06Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T04:52:06Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T04:52:06Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T04:52:06Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T04:52:06Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T04:52:06Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T04:52:06Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@701532f
+2026-01-10T07:00:09Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T07:00:09Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T07:00:09Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T07:00:09Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T07:00:09Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T07:00:09Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T07:00:10Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T07:00:10Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T07:00:10Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@f4a5609
+2026-01-10T07:02:31Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T07:02:31Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T07:02:31Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T07:02:31Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T07:02:31Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T07:02:31Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T07:02:31Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T07:02:31Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T07:02:31Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@7aea1ec
+2026-01-10T07:05:18Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T07:05:18Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T07:05:18Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T07:05:18Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T07:05:18Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T07:05:18Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T07:05:19Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T07:05:19Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T07:05:19Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T07:14:07Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T07:14:07Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T07:14:07Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T07:14:07Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T07:14:07Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T07:14:07Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T07:14:07Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T07:14:07Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T07:14:07Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@f4a5609
+2026-01-10T07:15:32Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T07:15:32Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T07:15:32Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T07:15:32Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T07:15:32Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T07:15:32Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T07:15:32Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T07:15:32Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T07:15:32Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@fe2557
+2026-01-10T07:20:20Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T07:20:20Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T07:20:20Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T07:20:20Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T07:20:20Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T07:20:20Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T07:20:22Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T07:20:22Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T07:20:22Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T07:20:36Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T07:20:36Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T07:20:36Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T07:20:36Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T07:20:36Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T07:20:36Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T07:20:37Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T07:20:37Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T07:20:37Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@7aea1ec
+2026-01-10T07:23:30Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T07:23:30Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T07:23:30Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T07:23:30Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T07:23:30Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T07:23:30Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T07:23:30Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T07:23:30Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T07:23:30Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@fe2557
+2026-01-10T07:35:17Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T07:35:17Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T07:35:17Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T07:35:17Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T07:35:17Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T07:35:17Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T07:35:19Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T07:35:19Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T07:35:19Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T07:40:12Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T07:40:12Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T07:40:12Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T07:40:12Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T07:40:12Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T07:40:12Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T07:40:13Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T07:40:13Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T07:40:13Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@3dbce9b
+2026-01-10T07:40:51Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T07:40:51Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T07:40:51Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T07:40:51Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T07:40:51Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T07:40:51Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T07:40:51Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T07:40:51Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T07:40:51Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@6013c12
+2026-01-10T07:50:20Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T07:50:21Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T07:50:21Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T07:50:21Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T07:50:21Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T07:50:21Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T07:50:22Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T07:50:22Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T07:50:22Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T06:01:20Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T06:01:20Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T06:01:20Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T06:01:20Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T06:01:20Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T06:01:20Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T06:01:20Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T06:01:20Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T06:01:20Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@66f4d7b
+2026-01-10T06:05:01Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T06:05:01Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T06:05:01Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T06:05:01Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T06:05:01Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T06:05:01Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T06:05:02Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T06:05:02Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T06:05:02Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T06:10:13Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T06:10:13Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T06:10:13Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T06:10:13Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T06:10:13Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T06:10:13Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T06:10:13Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T06:10:13Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T06:10:13Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@c90a110
+2026-01-10T06:12:22Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T06:12:22Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T06:12:22Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T06:12:22Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T06:12:22Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T06:12:22Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T06:12:23Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T06:12:23Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T06:12:23Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@325d49c
+2026-01-10T06:20:06Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T06:20:06Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T06:20:06Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T06:20:06Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T06:20:06Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T06:20:06Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T06:20:06Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T06:20:06Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T06:20:06Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T06:20:15Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T06:20:15Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T06:20:15Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T06:20:15Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T06:20:15Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T06:20:15Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T06:20:15Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T06:20:15Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@a1a3c14
+2026-01-10T06:20:15Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T06:25:58Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T06:25:58Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T06:25:58Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T06:25:58Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T06:25:58Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T06:25:58Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T06:25:59Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T06:25:59Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T06:25:59Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@f4a5609
+2026-01-10T06:29:34Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T06:29:34Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T06:29:34Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T06:29:34Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T06:29:34Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T06:29:34Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T06:29:34Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T06:29:34Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T06:29:34Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@c90a110
+2026-01-10T06:34:53Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T06:34:53Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T06:34:53Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T06:34:53Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T06:34:53Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T06:34:53Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T06:34:54Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T06:34:54Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T06:34:54Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T06:37:59Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T06:37:59Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T06:37:59Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T06:37:59Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T06:37:59Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T06:37:59Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T06:37:59Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T06:37:59Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T06:37:59Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@f4a5609
+2026-01-10T06:40:17Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T06:40:18Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T06:40:18Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T06:40:18Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T06:40:18Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T06:40:18Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T06:40:18Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T06:40:18Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T06:40:18Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@c90a110
+2026-01-10T06:44:52Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T06:44:52Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T06:44:52Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T06:44:52Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T06:44:52Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T06:44:52Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T06:44:52Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T06:44:52Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T06:44:52Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@7aea1ec
+2026-01-10T06:50:17Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T06:50:17Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T06:50:17Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T06:50:17Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T06:50:17Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T06:50:17Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T06:50:17Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T06:50:17Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T06:50:17Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T05:00:49Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T05:00:49Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T05:00:49Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T05:00:49Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T05:00:49Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T05:00:49Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T05:00:49Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T05:00:49Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@1d05f3b
+2026-01-10T05:00:49Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T05:04:40Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T05:04:40Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T05:04:40Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T05:04:40Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T05:04:40Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T05:04:40Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T05:04:41Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T05:04:42Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T05:04:42Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T05:19:39Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T05:19:40Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T05:19:40Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T05:19:40Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T05:19:40Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T05:19:40Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T05:19:41Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T05:19:41Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T05:19:41Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T05:34:42Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T05:34:43Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T05:34:43Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T05:34:43Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T05:34:43Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T05:34:43Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T05:34:44Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T05:34:44Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T05:34:44Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T05:36:36Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T05:36:36Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T05:36:36Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T05:36:36Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T05:36:36Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T05:36:36Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T05:36:37Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T05:36:37Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T05:36:37Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@255dc86
+2026-01-10T05:41:44Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T05:41:44Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T05:41:44Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T05:41:44Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T05:41:44Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T05:41:44Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T05:41:44Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-3-thread-1,5,main]
+2026-01-10T05:41:44Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T05:41:44Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@1f573d4
+2026-01-10T05:45:05Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T05:45:05Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T05:45:05Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T05:45:05Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T05:45:05Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T05:45:05Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T05:45:05Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T05:45:05Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@255dc86
+2026-01-10T05:45:05Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T05:47:47Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T05:47:47Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T05:47:47Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T05:47:47Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T05:47:47Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T05:47:47Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T05:47:47Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-3-thread-1,5,main]
+2026-01-10T05:47:47Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T05:47:47Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@7482f47
+2026-01-10T05:49:48Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T05:49:49Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T05:49:49Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T05:49:49Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T05:49:49Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T05:49:49Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T05:49:50Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T05:49:50Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T05:49:50Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T10:03:33Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T10:03:33Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T10:03:33Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T10:03:33Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T10:03:33Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T10:03:33Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T10:03:33Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T10:03:33Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T10:03:33Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@255dc86
+2026-01-10T10:06:17Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T10:06:17Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T10:06:17Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T10:06:17Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T10:06:17Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T10:06:17Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T10:06:17Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T10:06:17Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T10:06:17Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T10:18:17Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T10:18:17Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T10:18:17Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T10:18:17Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T10:18:17Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T10:18:17Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T10:18:17Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T10:18:17Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T10:18:17Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@255dc86
+2026-01-10T10:28:50Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T10:28:50Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T10:28:50Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T10:28:50Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T10:28:50Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T10:28:50Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T10:28:51Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T10:28:51Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T10:28:51Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@193bdc3
+2026-01-10T11:28:15Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T11:28:15Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T11:28:15Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T11:28:15Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T11:28:15Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T11:28:15Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T11:28:15Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T11:28:15Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T11:28:15Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@c2cbd6d
+2026-01-10T11:28:56Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T11:28:56Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T11:28:56Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T11:28:56Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T11:28:56Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T11:28:56Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T11:28:56Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T11:28:56Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@22da977
+2026-01-10T11:28:56Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T11:29:30Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T11:29:30Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T11:29:30Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T11:29:30Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T11:29:30Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T11:29:30Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T11:29:30Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T11:29:30Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T11:29:30Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@de543f9
+2026-01-10T11:30:17Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T11:30:17Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T11:30:17Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T11:30:17Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T11:30:17Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T11:30:17Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T11:30:17Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T11:30:17Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T11:30:17Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@90ad8c7
+2026-01-10T11:30:18Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T11:30:18Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T11:30:18Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T11:30:18Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T11:30:18Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T11:30:18Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T11:30:18Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T11:30:18Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T11:30:18Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@a5402f8
+2026-01-10T09:03:16Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T09:03:17Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T09:03:17Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T09:03:17Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T09:03:17Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T09:03:17Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T09:03:17Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T09:03:17Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T09:03:17Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@901a1dd
+2026-01-10T09:06:00Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T09:06:01Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T09:06:01Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T09:06:01Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T09:06:01Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T09:06:01Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T09:06:01Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T09:06:01Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T09:06:01Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T09:09:23Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T09:09:23Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T09:09:23Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T09:09:23Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T09:09:23Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T09:09:23Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T09:09:23Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T09:09:23Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T09:09:23Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@add6a30
+2026-01-10T09:10:54Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T09:10:54Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T09:10:54Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T09:10:54Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T09:10:54Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T09:10:54Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T09:10:54Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T09:10:54Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T09:10:54Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@701532f
+2026-01-10T09:15:51Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T09:15:51Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T09:15:51Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T09:15:51Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T09:15:51Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T09:15:51Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T09:15:51Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T09:15:51Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T09:15:51Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@901a1dd
+2026-01-10T09:18:58Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T09:18:58Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T09:18:58Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T09:18:58Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T09:18:58Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T09:18:58Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T09:18:59Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T09:18:59Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T09:18:59Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@78278e1
+2026-01-10T09:20:18Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T09:20:18Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T09:20:18Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T09:20:18Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T09:20:18Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T09:20:18Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T09:20:18Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T09:20:18Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T09:20:18Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@2683606
+2026-01-10T09:21:06Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T09:21:06Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T09:21:06Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T09:21:06Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T09:21:06Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T09:21:06Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T09:21:06Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T09:21:06Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T09:21:06Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T09:29:25Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T09:29:25Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T09:29:25Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T09:29:25Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T09:29:25Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T09:29:25Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T09:29:25Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T09:29:25Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@901a1dd
+2026-01-10T09:29:25Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T09:31:04Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T09:31:04Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T09:31:04Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T09:31:04Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T09:31:04Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T09:31:04Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T09:31:04Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T09:31:04Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T09:31:04Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@add6a30
+2026-01-10T09:36:07Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T09:36:08Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T09:36:08Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T09:36:08Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T09:36:08Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T09:36:08Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T09:36:09Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T09:36:09Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T09:36:09Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T09:51:15Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T09:51:16Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T09:51:16Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T09:51:16Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T09:51:16Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T09:51:16Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T09:51:16Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T09:51:16Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T09:51:16Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T08:03:21Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T08:03:21Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T08:03:21Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T08:03:21Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T08:03:21Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T08:03:21Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T08:03:21Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T08:03:21Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T08:03:21Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@b8a207f
+2026-01-10T08:05:42Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T08:05:43Z DEBUG c.x.g.a.a.ApiServiceLogger tokenInfoJson: {"apiToken":"Vs6W0f8UJThoqyxULCT3OPxM56g9LCHf06hNeTh9Iv2wpqMGCZU3gfd2TFTJCWHAE1RtRZQOvOwJW76ks61g7t37PL1zOcTn3fKU9mNB337K+4/1lUvjYTHLW/nGFMURV62LMdXucOCKfj4AGJlP59z0ZvXOSB3oo8M8t81+Ov/sEAQKEpusros9U6FJVXd3S3MDOF17HZDR/tH7HhncRcaOBiH5WwWAYBJvda+7k6LFskHh9lOccD7+ncFxw8F4EJJ0RzIkK8Wf31O2DfRE4SRMkEbj60j61Qzr7LFGKjgz/+JVC4pvMXB3JJVdlskL1AqI6BVaqTBYiMe48CgtGg==16778aaa84261792c9000000017680413741767954974","apiSalt":"868zNVV5t6nF3QE1","apiTokenExpireTime":1768041374}
+2026-01-10T08:05:43Z DEBUG c.x.g.a.a.ApiServiceLogger tokenInfoJson: {"apiToken":"Vs6W0f8UJThoqyxULCT3OPxM56g9LCHf06hNeTh9Iv2wpqMGCZU3gfd2TFTJCWHAE1RtRZQOvOwJW76ks61g7t37PL1zOcTn3fKU9mNB337K+4/1lUvjYTHLW/nGFMURV62LMdXucOCKfj4AGJlP59z0ZvXOSB3oo8M8t81+Ov/sEAQKEpusros9U6FJVXd3S3MDOF17HZDR/tH7HhncRcaOBiH5WwWAYBJvda+7k6LFskHh9lOccD7+ncFxw8F4EJJ0RzIkK8Wf31O2DfRE4SRMkEbj60j61Qzr7LFGKjgz/+JVC4pvMXB3JJVdlskL1AqI6BVaqTBYiMe48CgtGg==16778aaa84261792c9000000017680413741767954974","apiSalt":"868zNVV5t6nF3QE1","apiTokenExpireTime":1768041374}
+2026-01-10T08:05:43Z DEBUG c.x.g.a.a.ApiServiceLogger tokenInfoJson: {"apiToken":"Vs6W0f8UJThoqyxULCT3OPxM56g9LCHf06hNeTh9Iv2wpqMGCZU3gfd2TFTJCWHAE1RtRZQOvOwJW76ks61g7t37PL1zOcTn3fKU9mNB337K+4/1lUvjYTHLW/nGFMURV62LMdXucOCKfj4AGJlP59z0ZvXOSB3oo8M8t81+Ov/sEAQKEpusros9U6FJVXd3S3MDOF17HZDR/tH7HhncRcaOBiH5WwWAYBJvda+7k6LFskHh9lOccD7+ncFxw8F4EJJ0RzIkK8Wf31O2DfRE4SRMkEbj60j61Qzr7LFGKjgz/+JVC4pvMXB3JJVdlskL1AqI6BVaqTBYiMe48CgtGg==16778aaa84261792c9000000017680413741767954974","apiSalt":"868zNVV5t6nF3QE1","apiTokenExpireTime":1768041374}
+2026-01-10T08:05:43Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T08:05:43Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T08:05:43Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T08:05:43Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T08:05:43Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T08:05:43Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T08:05:43Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T08:05:43Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@f5454c1
+2026-01-10T08:14:06Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T08:14:06Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T08:14:06Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T08:14:06Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T08:14:06Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T08:14:06Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T08:14:06Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T08:14:06Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T08:14:06Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@8e4c622
+2026-01-10T08:14:39Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T08:14:39Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T08:14:39Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T08:14:39Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T08:14:39Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T08:14:39Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T08:14:39Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T08:14:39Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T08:14:39Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@cdd2070
+2026-01-10T08:15:05Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T08:15:06Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T08:15:06Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T08:15:06Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T08:15:06Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T08:15:06Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T08:15:06Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T08:15:06Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@901a1dd
+2026-01-10T08:15:06Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T08:16:34Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T08:16:34Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T08:16:34Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T08:16:34Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T08:16:34Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T08:16:34Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T08:16:35Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T08:16:35Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T08:16:35Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@8e4c622
+2026-01-10T08:17:23Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T08:17:23Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T08:17:23Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T08:17:23Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T08:17:23Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T08:17:23Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T08:17:23Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T08:17:23Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T08:17:23Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@8e4c622
+2026-01-10T08:18:31Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T08:18:31Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T08:18:31Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T08:18:31Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T08:18:31Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T08:18:31Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T08:18:32Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T08:18:32Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T08:18:32Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@b8a207f
+2026-01-10T08:20:38Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T08:20:38Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T08:20:38Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T08:20:38Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T08:20:38Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T08:20:38Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T08:20:38Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T08:20:38Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T08:20:38Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@3fb388a
+2026-01-10T08:20:40Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T08:20:40Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T08:20:40Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T08:20:40Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T08:20:40Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T08:20:40Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T08:20:42Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T08:20:42Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T08:20:42Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T08:24:11Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T08:24:11Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T08:24:11Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T08:24:11Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T08:24:11Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T08:24:11Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T08:24:11Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T08:24:11Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T08:24:11Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@1eca46b
+2026-01-10T08:25:01Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T08:25:01Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T08:25:01Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T08:25:01Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T08:25:01Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T08:25:01Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T08:25:01Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T08:25:01Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T08:25:01Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@1eca46b
+2026-01-10T08:27:41Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T08:27:41Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T08:27:41Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T08:27:41Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T08:27:41Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T08:27:41Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T08:27:41Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T08:27:41Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T08:27:41Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@22661b5
+2026-01-10T08:28:38Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T08:28:38Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T08:28:38Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T08:28:38Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T08:28:38Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T08:28:38Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T08:28:38Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T08:28:38Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T08:28:38Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@901a1dd
+2026-01-10T08:32:52Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T08:32:52Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T08:32:52Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T08:32:52Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T08:32:52Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T08:32:52Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T08:32:52Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T08:32:52Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@add6a30
+2026-01-10T08:32:52Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T08:35:50Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T08:35:50Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T08:35:50Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T08:35:50Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T08:35:50Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T08:35:50Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T08:35:51Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T08:35:51Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T08:35:51Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T08:47:10Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T08:47:11Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T08:47:11Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T08:47:11Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T08:47:11Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T08:47:11Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T08:47:11Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T08:47:11Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T08:47:11Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@901a1dd
+2026-01-10T08:50:55Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T08:50:55Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T08:50:55Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T08:50:55Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T08:50:55Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T08:50:55Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T08:50:57Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T08:50:57Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T08:50:57Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@5456bcf
+2026-01-10T12:03:48Z DEBUG c.x.g.GuideMateApplication onCreate start
+2026-01-10T12:03:48Z INFO  SLAM/Native JNI_OnLoad: Initialized JNI logger
+2026-01-10T12:03:48Z INFO  c.x.g.a.s.GuidemateApi Connecting to service
+2026-01-10T12:03:48Z INFO  c.x.g.a.s.GuidemateApi Binding Service
+2026-01-10T12:03:48Z INFO  c.x.g.a.s.GuidemateApi Binding Service result true
+2026-01-10T12:03:48Z INFO  c.x.g.a.s.GuidemateApi Waiting for service bind
+2026-01-10T12:03:48Z INFO  c.x.g.a.s.GuidemateApi Service Connected Thread[pool-2-thread-1,5,main]
+2026-01-10T12:03:48Z INFO  c.x.g.a.s.GuidemateApi Service bind success
+2026-01-10T12:03:48Z INFO  c.x.g.a.s.GuidemateApi Service bind result true com.xiaoyu.guidemate.service.IGudiemateInterface$Stub$Proxy@41271e3
